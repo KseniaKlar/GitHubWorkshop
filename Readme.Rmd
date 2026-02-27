@@ -6,4 +6,9 @@ Gitworkshop readme
 
 In the GitHub_installation script I have nstalled git, configured it to my computer and am practicing using git
 
+<<<<<<< HEAD
 I will click ammed previous commit
+
+
+I will pull this file
+
